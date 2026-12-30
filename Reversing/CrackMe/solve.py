@@ -1,0 +1,10 @@
+key1 = bytes.fromhex("87EF024FF6C063CC50BD929AC0FE4965C4380FD68CE6591626B02BB2F121441E6FCF8C58C0")
+byte_2030 = bytes.fromhex("E18363288DAC53BA63D1EBC5F4903D54B60B7989F89468754D8574C5AE52757901FBE06DBD")
+flag = []
+for a,b in zip(key1, byte_2030):
+    flag.append(a^b)
+
+print(bytes(flag).decode())
+
+
+
